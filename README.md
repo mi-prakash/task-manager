@@ -67,7 +67,7 @@ Task information and ordering are stored in the database, so changes remain avai
 
 Ensure the following software is installed:
 
-- PHP 8.3 or higher
+- PHP 8.5 or higher
 - Composer
 - MySQL 8.0 or a compatible MySQL version
 - Node.js and npm
